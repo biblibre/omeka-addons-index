@@ -3244,6 +3244,22 @@
     "Export": {
         "versions": [
             {
+                "url": "https:\/\/github.com\/biblibre\/omeka-plugin-Export\/releases\/download\/v0.3.0\/Export-0.3.0.zip",
+                "date": "2026-11-27",
+                "info": {
+                    "name": "Export",
+                    "author": "BibLibre",
+                    "description": "Extensible export plugin",
+                    "link": "https:\/\/github.com\/biblibre\/omeka-plugin-Export",
+                    "version": "0.3.0",
+                    "support_link": "https:\/\/github.com\/biblibre\/omeka-plugin-Export\/issues",
+                    "license": "GPL",
+                    "omeka_minimum_version": "2.0",
+                    "omeka_target_version": "3.1",
+                    "tags": "export"
+                }
+            },
+            {
                 "url": "https:\/\/github.com\/biblibre\/omeka-plugin-Export\/releases\/download\/v0.2.0\/Export-0.2.0.zip",
                 "date": "2023-03-16",
                 "info": {
@@ -6967,6 +6983,21 @@
     },
     "StaticSiteExport": {
         "versions": [
+            {
+                "url": "https:\/\/github.com\/omeka\/plugin-StaticSiteExport\/releases\/download\/v1.0.1\/StaticSiteExport-1.0.1.zip",
+                "date": "2026-12-01",
+                "info": {
+                    "name": "Static Site Export",
+                    "author": "Omeka Team",
+                    "description": "Export static sites.",
+                    "link": "https:\/\/omeka.org\/classic\/docs\/Plugins\/StaticSiteExport\/",
+                    "version": "1.0.1",
+                    "support_link": "https:\/\/forum.omeka.org\/c\/omeka-classic\/plugins",
+                    "license": "GPL",
+                    "omeka_minimum_version": "3.0",
+                    "omeka_target_version": "3.0"
+                }
+            },
             {
                 "url": "https:\/\/github.com\/omeka\/plugin-StaticSiteExport\/releases\/download\/v1.0\/StaticSiteExport-1.0.zip",
                 "date": "2026-04-20",
