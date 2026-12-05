@@ -7687,6 +7687,22 @@
     "ZoteroImport": {
         "versions": [
             {
+                "url": "https:\/\/github.com\/omeka\/plugin-ZoteroImport\/releases\/download\/v2.4\/ZoteroImport-2.4.zip",
+                "date": "2026-12-03",
+                "info": {
+                    "name": "Zotero Import",
+                    "author": "Omeka Team",
+                    "description": "Imports libraries and collections from Zotero user and group accounts.",
+                    "license": "GPLv3",
+                    "link": "https:\/\/omeka.org\/classic\/docs\/Plugins\/ZoteroImport\/",
+                    "support_link": "https:\/\/forum.omeka.org\/c\/omeka-classic\/plugins",
+                    "version": "2.4",
+                    "omeka_minimum_version": "2.0",
+                    "omeka_target_version": "3.2",
+                    "tags": "zotero,import"
+                }
+            },
+            {
                 "url": "https:\/\/github.com\/omeka\/plugin-ZoteroImport\/releases\/download\/v2.3\/ZoteroImport-2.3.zip",
                 "date": "2024-05-29",
                 "info": {
