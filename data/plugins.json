@@ -631,24 +631,6 @@
             }
         ]
     },
-    "BlogShortcode": {
-        "versions": [
-            {
-                "url": "https:\/\/github.com\/ebellempire\/BlogShortcode\/releases\/download\/v1.0\/BlogShortcode.zip",
-                "date": "2017-10-19",
-                "info": {
-                    "name": "Blog Shortcode",
-                    "author": "Erin Bell",
-                    "description": "Allows users to display a list of simple pages in a blog-like format.",
-                    "link": "http:\/\/erinbell.org",
-                    "omeka_minimum_version": "2.4",
-                    "omeka_tested_up_to": "2.5",
-                    "version": "1.0",
-                    "tags": "pages, blog, news, simplepages, display"
-                }
-            }
-        ]
-    },
     "Blogger": {
         "versions": [
             {
@@ -7332,26 +7314,6 @@
                     "omeka_target_version": "3.0",
                     "license": "GPLv3",
                     "required_plugins": "ExhibitBuilder"
-                }
-            }
-        ]
-    },
-    "TimelineShortcode": {
-        "versions": [
-            {
-                "url": "https:\/\/github.com\/ebellempire\/TimelineShortcode\/releases\/download\/v.1.0.2\/TimelineShortcode.zip",
-                "date": "2017-10-19",
-                "info": {
-                    "name": "Timeline Shortcode",
-                    "author": "Erin Bell",
-                    "description": "An Omeka plugin that adds a shortcode for displaying a list of items sorted by date.",
-                    "link": "http:\/\/erinbell.org\/",
-                    "support_link": "http:\/\/erinbell.org\/",
-                    "omeka_minimum_version": "2.0",
-                    "omeka_tested_up_to": "2.3.1",
-                    "version": "1.0",
-                    "license": "GPLv3",
-                    "tags": "timeline,items,list, shortcode"
                 }
             }
         ]
